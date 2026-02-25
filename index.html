@@ -3,30 +3,37 @@
     <head>
         <meta charset="UTF-8">
         <title>Odin Recipes</title>
+        <link rel="stylesheet" href="home.css">
     </head>
 
     <body>
-        <h1>Hello Everyone!</h1>
-        <p> Here we have my first website Project</p>
-        <p>Down below I will demonstrate how much I have learnt so far into my coding career.</p>
-        <p>Below me I will have 3 links to food recipes that I enjoy with photos of them.</p> 
-    <strong>
-        <ol>
-<!--  i have been struggling to get the link to work to another page for pizza 18/2/26 18:01 -->
-          <a href="./pizza.html"><li>Homemade Pizza</li></a> 
-          <img src="./img/pizza.jpg" alt="beautiful pizza" height="100" width="100">
-                     
-          <!-- i found out that i added > after the <a "<a> on line 15 18/2/26 18:10 -->
-            <!-- loaded on internet with explorer.exe index.html - found that my pizza link doesn't work as its saying file not found 18/2/26 18:15 -->
-         <!-- what i done was delete the file as it was empty - created a new file in pizza folder - created new pizza.html then copied link into href " 18/2/26 18:33 -->
-        
-         <a href="./burger.html"><li>Homemade Burger</li></a>
-            <img src="./img/burger.jpg" alt="beautiful Burger" height="100" width="100">
+        <div class="info">
+            <h1 class="title">Hello Everyone!</h1>
+        <div class="p1"><p> Here we have my first website Project</p> </div>
+        <div class="p2"><p>Down below I will demonstrate how much I have learnt so far into my coding career.</p> </div>
+        <div class="p3"><p>Below me I will have 3 links to food recipes that I enjoy with photos of them.</p> </div>
+        </div>
+        <div class="button-container">
+          <div class="link1">
+            <a href="./pizza.html">
+             <div class="button1">
+                <button><p>Homemade Pizza</p></button> </div>
+            </a>
+          <img src="./img/pizza.jpg" alt="beautiful pizza" height="100" width="100"></div>
 
-        <a href="./rice.html"><li>Old Fashioned Chicken & Rice</li></a>
-        <img src="./img/rice.jpg" alt="Chicken and rice" height="100" width="100">
-       <!-- 18/2/26 18:52 when im next coding i will need to do each page for pizza - burger - C&R - will need to add ingredients to each page as a list and cooking instructions as paragraphs + add images to each page -->
-        </ol>
-    </strong>
+         <div class="link2">
+            <a href="./burger.html">
+               <div class="button2">
+                <button><p>Homemade Burger</p></button> </div>
+            </a>
+            <img src="./img/burger.jpg" alt="beautiful Burger" height="100" width="100"></div>
+
+        <div class="link3">
+            <a href="./rice.html">
+             <div class="button3">
+                <button><p>Old Fashioned Chicken & Rice</p></button> </div>
+                </a>
+        <img src="./img/rice.jpg" alt="Chicken and rice" height="100" width="100"> </div>
+    </div>
     </body>
 </html>
